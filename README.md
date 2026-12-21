@@ -166,6 +166,7 @@ These members have demonstrated exceptional trust through their direct contribut
 - **[@ninjacatcher](https://github.com/ninjacatcher)**
 - **[@spirillen](https://github.com/spirillen)**
 - **[@Tomvivi](https://github.com/Tomvivi)**
+- **[@zerobait-taskforce](zerobait-taskforce)**
 
 > [!IMPORTANT]
 > Their vigilance ensures that every community contribution is validated, keeping our threat intelligence accurate and reliable for everyone.
