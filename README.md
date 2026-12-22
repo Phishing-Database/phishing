@@ -158,7 +158,7 @@ The **Safekeepers** team is entrusted with the day-to-day operation and maintena
 These members have demonstrated exceptional trust through their direct contributions and ongoing support. We are honored to have them managing the heart of our data:
 
 - **Jason Go** ([@jasongodev](https://github.com/jasongodev))
-- **Jeff Mendez** ([@j-mendez])(https://github.com/j-mendez)
+- **Jeff Mendez** ([@j-mendez](https://github.com/j-mendez))
 - **Martín Gómez** ([@soymgomez](https://github.com/soymgomez))
 - **Samantha Fry** ([@benolot](https://github.com/benolot))
 - **Scott Petty** ([@g0d33p3rsec](https://github.com/g0d33p3rsec))
@@ -166,7 +166,7 @@ These members have demonstrated exceptional trust through their direct contribut
 - **[@ninjacatcher](https://github.com/ninjacatcher)**
 - **[@spirillen](https://github.com/spirillen)**
 - **[@Tomvivi](https://github.com/Tomvivi)**
-- **[@zerobait-taskforce](zerobait-taskforce)**
+- **[@zerobait-taskforce](https://github.com/zerobait-taskforce)**
 
 > [!IMPORTANT]
 > Their vigilance ensures that every community contribution is validated, keeping our threat intelligence accurate and reliable for everyone.
