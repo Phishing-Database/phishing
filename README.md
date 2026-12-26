@@ -50,6 +50,11 @@ Contributions are categorized by **Intent** (Directory) and **Timeframe** (Sub-d
 
 ## Additions
 
+> [!IMPORTANT]
+> Our goal is to keep everyone safe while respecting third-party licenses. Only submit entries that you found yourself or have the right to share under this project's MIT License. Do not copy from feeds or lists whose terms restrict redistribution or commercial use.
+>
+> Large campaigns reach many people, so it's fine if an entry you found yourself also appears in another list. Please tell us where and when you found it.
+
 We use these files to submit new malicious subjects.
 
 | Data Type  | Filename                             | Description                                           |
